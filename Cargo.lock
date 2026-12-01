@@ -671,6 +671,7 @@ dependencies = [
 [[package]]
 name = "fframes"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "clap",
  "colored",
@@ -709,6 +710,7 @@ dependencies = [
 [[package]]
 name = "fframes-media"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -730,6 +732,7 @@ dependencies = [
 [[package]]
 name = "fframes-media-dir-macro"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -742,7 +745,7 @@ dependencies = [
 
 [[package]]
 name = "fframes-python"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "clap",
  "fframes",
@@ -756,6 +759,7 @@ dependencies = [
 [[package]]
 name = "fframes_skia_renderer"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "ash",
  "core-foundation",
@@ -770,6 +774,7 @@ dependencies = [
 [[package]]
 name = "fframes_three_d"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -2580,9 +2585,9 @@ checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 
 [[package]]
 name = "svgr"
-version = "0.50.2"
+version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77dd17415626548d1c5632ed29d6ca53b4c2357328048c93df312f2218559a95"
+checksum = "1c4ca5d70fab22333f7ea7de99b5a7e273cf4b29bd9d8b28e3977b3daac7fc8f"
 dependencies = [
  "bytemuck",
  "gif",
@@ -2598,6 +2603,7 @@ dependencies = [
 [[package]]
 name = "svgr-macro"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "lazy_static",
  "proc-macro-crate",
@@ -2611,9 +2617,9 @@ dependencies = [
 
 [[package]]
 name = "svgrtypes"
-version = "0.50.2"
+version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a0f9548deca93a15eac9ee428112a890d83483e1e17e9427ee9f2c36e0a50d24"
+checksum = "d01e129db840881357043393e2b2ec41ed2f0f012409d27c324e25346091f070"
 dependencies = [
  "kurbo",
  "proc-macro2",
@@ -2964,9 +2970,9 @@ checksum = "81e544489bf3d8ef66c953931f56617f423cd4b5494be343d9b9d3dda037b9a3"
 
 [[package]]
 name = "usvgr"
-version = "0.50.2"
+version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7e4e01e5fa513a3607babe625eb5e59d3064016124bb70782b20c30642132860"
+checksum = "157a8545c1764f266393e38b1b87450db31aac1edbe82ef32411c20a9c50731a"
 dependencies = [
  "ahash",
  "base64 0.22.1",
@@ -3147,6 +3153,7 @@ dependencies = [
 [[package]]
 name = "webvtt-parser"
 version = "1.4.1"
+source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
 dependencies = [
  "nom 7.1.3",
  "nom_locate",
