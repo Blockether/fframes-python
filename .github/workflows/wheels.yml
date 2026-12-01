@@ -69,11 +69,14 @@ jobs:
       - name: Install FFmpeg 9
         if: runner.os == 'Windows'
         env:
-          FFMPEG_BUILD: ffmpeg-n9.0-latest-win64-gpl-shared-9.0
+          FFMPEG_TAG: autobuild-2026-10-31-12-59
+          FFMPEG_BUILD: ffmpeg-n9.0.2-39-g7adfbe40dc-win64-gpl-shared-9.0
+          FFMPEG_SHA256: 1d9823c35c7a7e2f54d1438cf61030d6efabe3278de01c191309d1e828bb74df
         run: |
           TMP_DIR="$(cygpath -u "$RUNNER_TEMP")"
           curl -fsSL -o "$TMP_DIR/ffmpeg.zip" \
-            "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/$FFMPEG_BUILD.zip"
+            "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/$FFMPEG_TAG/$FFMPEG_BUILD.zip"
+          printf '%s  %s\n' "$FFMPEG_SHA256" "$TMP_DIR/ffmpeg.zip" | sha256sum --check
           7z x "$TMP_DIR/ffmpeg.zip" -o"$TMP_DIR" > /dev/null
           FFMPEG_DIR="$(cygpath -w "$TMP_DIR/$FFMPEG_BUILD")"
           echo "FFMPEG_DIR=$FFMPEG_DIR" >> "$GITHUB_ENV"

@@ -671,7 +671,7 @@ dependencies = [
 [[package]]
 name = "fframes"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "clap",
  "colored",
@@ -710,7 +710,7 @@ dependencies = [
 [[package]]
 name = "fframes-media"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -732,7 +732,7 @@ dependencies = [
 [[package]]
 name = "fframes-media-dir-macro"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -759,7 +759,7 @@ dependencies = [
 [[package]]
 name = "fframes_skia_renderer"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "ash",
  "core-foundation",
@@ -774,7 +774,7 @@ dependencies = [
 [[package]]
 name = "fframes_three_d"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "base64 0.22.1",
  "bytemuck",
@@ -2603,7 +2603,7 @@ dependencies = [
 [[package]]
 name = "svgr-macro"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "lazy_static",
  "proc-macro-crate",
@@ -3153,7 +3153,7 @@ dependencies = [
 [[package]]
 name = "webvtt-parser"
 version = "1.4.1"
-source = "git+https://github.com/Blockether/fframes?rev=6d0740dfc13a12313d0b656704ce50b5c12f190d#6d0740dfc13a12313d0b656704ce50b5c12f190d"
+source = "git+https://github.com/Blockether/fframes?rev=f1c59a36bea94d1ee142e8e2f183655af5274040#f1c59a36bea94d1ee142e8e2f183655af5274040"
 dependencies = [
  "nom 7.1.3",
  "nom_locate",
